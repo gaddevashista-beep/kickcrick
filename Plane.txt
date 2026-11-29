@@ -1,0 +1,18 @@
+ipl-auction/
+├── package.json
+├── next.config.ts
+├── tsconfig.json
+├── drizzle.config.json
+├── eslint.config.mjs
+├── postcss.config.mjs
+└── src/
+    └── app/
+        ├── page.tsx
+        ├── layout.tsx
+        └── globals.css
+
+Run locally: npm ci, then npm run dev.
+Build for production: npm run build.
+To deploy, push the branch to GitHub, import the repository in Vercel,
+and select the branch to deploy. Use the Next.js framework preset.
+The site does not need a database or environment variables.

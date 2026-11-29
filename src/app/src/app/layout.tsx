@@ -1,10 +1,9 @@
-
 import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "KickCrick | IPL Auction",
-  description: "The ultimate multiplayer IPL auction experience.",
+  description: "The ultimate IPL auction experience",
 };
 
 export default function RootLayout({
@@ -18,4 +17,3 @@ export default function RootLayout({
     </html>
   );
 }
-

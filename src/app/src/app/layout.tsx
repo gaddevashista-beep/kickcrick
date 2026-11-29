@@ -1,16 +1,17 @@
-import type { Metadata } from "next";
+
+import React from "react";
 import "./globals.css";
 
-export const metadata: Metadata = {
-  title: "KickCrick | IPL Auction",
-  description: "The ultimate IPL auction experience",
+export const metadata = {
+  title: "KickCrick - IPL Auction",
+  description: "Live IPL Auction Platform",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
       <body>{children}</body>
